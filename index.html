@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mostafa Emad, Flutter Mobile Developer</title>
+<meta name="description" content="Portfolio of Mostafa Emad, a Flutter mobile developer and Software Engineering graduate from Aswan, Egypt. Flutter, Dart, Firebase and REST APIs.">
+<meta name="theme-color" content="#0b1626">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='18' fill='%23ff7a59'/%3E%3Ctext x='32' y='42' font-size='26' font-weight='800' text-anchor='middle' font-family='sans-serif' fill='%230b1626'%3EME%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#0b1626;--navy2:#12233a;--navy3:#1a3150;--cloud:#f2f5fa;--coral:#ff7a59;--teal:#5eead4;--mut:#9fb0c6;--ink:#0b1626;--pad:clamp(20px,4vw,56px);--f:'Archivo',system-ui,-apple-system,'Segoe UI',sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{background:var(--navy);color:#fff;font:400 17px/1.55 var(--f);-webkit-font-smoothing:antialiased}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--teal);outline-offset:3px}
+::selection{background:var(--coral);color:var(--navy)}
+.wrap{max-width:1240px;margin:0 auto;padding:0 var(--pad)}
+h1,h2,h3{font-weight:800;font-stretch:118%;letter-spacing:-.03em;line-height:.98}
+h2{font-size:clamp(38px,5vw,70px)}
+.nav{position:fixed;top:16px;left:50%;transform:translateX(-50%);z-index:20;display:flex;align-items:center;gap:6px;padding:6px;border-radius:999px;background:rgba(18,35,58,.72);border:1px solid rgba(255,255,255,.14);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);font-weight:600;font-size:14.5px;white-space:nowrap}
+.nav a{text-decoration:none;padding:9px 15px;border-radius:999px;color:#dbe5f3}
+.nav a:hover{background:rgba(255,255,255,.1)}
+.nav a.cv{background:var(--coral);color:var(--navy);font-weight:700}
+.nav a.cv:hover{background:#ff9275}
+.hero{position:relative;overflow:hidden;padding:130px 0 90px;background:radial-gradient(60% 55% at 78% 30%,rgba(255,122,89,.32),transparent 70%),radial-gradient(50% 50% at 95% 85%,rgba(94,234,212,.16),transparent 70%),var(--navy)}
+.hero .wrap{display:grid;grid-template-columns:1.2fr 1fr;gap:50px;align-items:center}
+.pill{display:inline-flex;align-items:center;gap:10px;padding:8px 16px;border-radius:999px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);font-size:14px;font-weight:600}
+.pill i{width:9px;height:9px;border-radius:50%;background:var(--teal);box-shadow:0 0 0 4px rgba(94,234,212,.22)}
+h1{font-size:clamp(50px,7.2vw,108px);margin-top:26px}
+.role{font:700 clamp(20px,2.2vw,28px)/1.2 var(--f);font-stretch:108%;color:var(--coral);margin-top:20px}
+.sum{color:#cfdaea;margin-top:20px;max-width:54ch}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.btn{display:inline-block;padding:14px 26px;border-radius:999px;font-weight:700;font-size:15px;text-decoration:none;background:var(--coral);color:var(--navy);border:2px solid var(--coral)}
+.btn:hover{background:#ff9275;border-color:#ff9275}
+.btn.o{background:none;color:#fff;border-color:rgba(255,255,255,.35)}.btn.o:hover{background:rgba(255,255,255,.1);border-color:#fff}
+.stats{display:grid;grid-template-columns:repeat(4,auto);justify-content:start;gap:12px 34px;margin-top:40px;padding-top:26px;border-top:1px solid rgba(255,255,255,.14)}
+.stats b{display:block;font:800 clamp(26px,2.8vw,38px)/1 var(--f);font-stretch:118%}
+.stats span{display:block;color:var(--mut);font-size:13.5px;line-height:1.3;margin-top:6px;max-width:15ch}
+.stage{position:relative;justify-self:center;width:max-content}
+.phone{margin:0;border-radius:36px;border:7px solid #060b14;background:#060b14;overflow:hidden;box-shadow:0 0 0 1px rgba(255,255,255,.16),0 40px 70px -24px rgba(0,0,0,.75)}
+.phone img{display:block;width:100%;aspect-ratio:9/19;object-fit:cover;object-position:top}
+.stage .phone{width:clamp(230px,23vw,320px)}
+.stage .phone img{object-position:56% 0}
+.fl{position:absolute;padding:12px 16px;border-radius:18px;background:rgba(18,35,58,.78);border:1px solid rgba(255,255,255,.18);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);font-weight:700;font-size:15px;line-height:1.25;box-shadow:0 18px 40px -16px rgba(0,0,0,.6)}
+.fl small{display:block;font-weight:500;color:var(--mut);font-size:12.5px}
+.f1{left:-58px;top:16%}.f2{right:-52px;top:46%}.f3{left:-40px;bottom:9%}
+section{padding:clamp(80px,10vw,130px) 0 0}
+.head p{color:var(--mut);margin-top:14px;max-width:52ch}
+.bento{display:grid;grid-template-columns:repeat(12,1fr);gap:22px;margin-top:46px}
+.card{position:relative;overflow:hidden;display:flex;flex-direction:column;grid-column:span 6;padding:32px 32px 0;border-radius:30px;background:linear-gradient(165deg,var(--navy3),var(--navy2) 55%);border:1px solid rgba(255,255,255,.1);transition:border-color .3s,transform .3s}
+.card.w{grid-column:span 7}.card.n{grid-column:span 5}
+.card:hover{border-color:rgba(255,122,89,.7)}
+.card h3{font-size:clamp(30px,3.2vw,44px)}
+.card p{color:#cfdaea;margin-top:14px;max-width:48ch;font-size:16px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.tags span{padding:5px 13px;border-radius:999px;border:1px solid rgba(255,255,255,.2);font-size:13.5px;font-weight:600;color:#e6eef9}
+.gh{display:inline-block;margin-top:18px;font-weight:700;color:var(--teal);text-decoration:none}
+.gh:hover{text-decoration:underline}
+.shot{height:330px;margin:30px -32px 0;display:flex;justify-content:center;align-items:flex-start;overflow:hidden;margin-top:auto;padding-top:34px}
+.shot .phone{width:min(66%,232px);flex:none;transition:transform .4s}
+.card:hover .shot .phone,.card:hover .shot .mock{transform:translateY(-10px)}
+.shot .mock{width:min(72%,300px);flex:none;border-radius:22px;overflow:hidden;box-shadow:0 30px 60px -20px rgba(0,0,0,.7);transition:transform .4s}
+.shot .mock img{display:block;width:100%}
+.txt{padding-bottom:6px}
+.card.plain{padding-bottom:32px}
+.card.plain svg{margin-top:auto;padding-top:24px;max-width:100%}
+.more{margin-top:26px;color:var(--mut)}.more a{color:#fff;font-weight:700}
+.light{background:var(--cloud);color:var(--ink);margin-top:clamp(80px,10vw,130px);padding:clamp(70px,9vw,120px) 0}
+.light h2{color:var(--ink)}
+.two{display:grid;grid-template-columns:1.6fr 1fr;gap:34px;margin-top:44px;align-items:start}
+.job{background:#fff;border:1px solid #e1e7f0;border-radius:26px;padding:30px}
+.job+.job{margin-top:20px}
+.job h3{font-size:clamp(21px,2.1vw,27px);line-height:1.15;font-stretch:108%;letter-spacing:-.02em}
+.job .when{display:inline-block;margin-top:10px;padding:4px 13px;border-radius:999px;background:#ffe9e2;color:#a4320f;font-weight:700;font-size:13.5px}
+.job ul{margin:16px 0 0 20px}.job li{margin-top:8px;color:#26364d}.job li::marker{color:var(--coral)}
+.side .job{padding:26px}
+.side h3{font-size:22px;font-stretch:108%;letter-spacing:-.02em}
+.side p,.side li{color:#26364d;font-size:16px;margin-top:8px}
+.side ul{margin:8px 0 0 18px}.side li::marker{color:var(--coral)}
+.skills{display:grid;grid-template-columns:repeat(3,1fr);gap:28px 30px;margin-top:70px}
+.skills h4{font-size:15px;font-weight:800;margin-bottom:12px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips span{padding:6px 14px;border-radius:999px;background:#e3eaf5;font-weight:600;font-size:14.5px;color:#1c2d46}
+.contact{padding-bottom:50px}
+.mail{display:block;margin-top:34px;font:800 clamp(22px,4vw,60px)/1.05 var(--f);font-stretch:112%;letter-spacing:-.03em;text-decoration:none;overflow-wrap:anywhere}
+.mail:hover{color:var(--coral)}
+.cols{display:flex;flex-wrap:wrap;gap:12px 40px;margin-top:40px;font-weight:700}
+.cols a{text-decoration:none;border-bottom:2px solid rgba(255,255,255,.25)}.cols a:hover{border-color:var(--coral)}
+.foot{margin-top:70px;padding-top:24px;border-top:1px solid rgba(255,255,255,.14);color:var(--mut);font-size:14px}
+@media(max-width:959px){
+.nav a:nth-child(3),.nav a:nth-child(4){display:none}
+.hero .wrap,.two{grid-template-columns:1fr}
+.hero{padding-top:110px}
+.stage{margin-top:30px}.f1{left:-8px}.f2{right:-8px}.f3{left:-8px}
+.card,.card.w,.card.n{grid-column:1/-1}
+.skills{grid-template-columns:1fr 1fr}
+}
+@media(max-width:560px){
+.stats{grid-template-columns:1fr 1fr}
+.skills{grid-template-columns:1fr}
+.nav{font-size:13.5px}.nav a{padding:8px 11px}
+.f1{top:8%}.f2{top:44%}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.card,.shot .phone,.shot .mock{transition:none}}
+</style>
+</head>
+<body>
+<nav class="nav" aria-label="Main"><a href="#work">Work</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#contact">Contact</a><a class="cv" href="assets/docs/Mostafa_Emad_CV.pdf">CV</a></nav>
+
+<header class="hero">
+<div class="wrap">
+<div>
+<span class="pill"><i></i>Open to remote and relocation</span>
+<h1>Mostafa Emad</h1>
+<p class="role">Flutter Mobile Developer</p>
+<p class="sum">Flutter mobile developer and Software Engineering graduate (B.Sc., AASTMT). Built and deployed 4+ Flutter applications with Firebase and REST APIs, delivered 3 freelance client projects, and completed 90+ hours of intensive mobile development training at the National Telecommunication Institute (NTI). Strong foundation in OOP, data structures, and software testing (TDD). Seeking a Flutter / mobile developer role, open to software developer roles, in a professional engineering team.</p>
+<div class="btns"><a class="btn" href="assets/docs/Mostafa_Emad_CV.pdf">Download CV</a><a class="btn o" href="#work">See my work</a></div>
+<div class="stats">
+<div><b>4+</b><span>Flutter apps built and deployed</span></div>
+<div><b>3</b><span>freelance projects delivered</span></div>
+<div><b>5.0</b><span>client satisfaction rating</span></div>
+<div><b>90+</b><span>training hours at NTI</span></div>
+</div>
+</div>
+<div class="stage">
+<figure class="phone"><img src="assets/images/me.jpg" alt="Mostafa Emad in a black suit"></figure>
+<div class="fl f1">Flutter and Dart<small>4+ apps deployed</small></div>
+<div class="fl f2">Firebase<small>Auth, Firestore, Storage</small></div>
+<div class="fl f3">Google Play<small>2 apps prepared for release</small></div>
+</div>
+</div>
+</header>
+
+<section id="work">
+<div class="wrap">
+<div class="head"><h2>Selected projects</h2><p>Real screens from the apps I built. Everything here is also listed in my CV.</p></div>
+<div class="bento">
+
+<article class="card w">
+<div class="txt"><h3>Savora</h3>
+<p>Homemade food delivery platform, built as a graduation project by a team of seven. I developed the mobile frontend and integrated it with a microservices-based backend hosted on Railway. I also implemented OpenStreetMap-based geo-routing and AI/OCR integration using Google Cloud Vision, and contributed to the architecture documentation.</p>
+<div class="tags"><span>Flutter</span><span>Microservices</span><span>OpenStreetMap</span><span>Google Cloud Vision</span></div></div>
+<div class="shot"><figure class="phone"><img src="assets/images/savora.jpg" alt="Savora home screen with food categories and offers" loading="lazy"></figure></div>
+</article>
+
+<article class="card n">
+<div class="txt"><h3>Anupes Coach</h3>
+<p>An app with separate portals for users and coaches, using REST APIs for the application logic and data. Built solo as an NTI demo project.</p>
+<div class="tags"><span>Flutter</span><span>Dart</span><span>REST APIs</span><span>Firebase</span></div>
+<a class="gh" href="https://github.com/mostafaemad21/Anupes_Coatch" target="_blank" rel="noopener">View on GitHub</a></div>
+<div class="shot"><figure class="phone"><img src="assets/images/anupes.jpg" alt="Anupes Coach age selection screen" loading="lazy"></figure></div>
+</article>
+
+<article class="card n">
+<div class="txt"><h3>StudyFlow</h3>
+<p>Study-session organization and progress tracking, with Firebase cloud synchronization and a responsive UI.</p>
+<div class="tags"><span>Flutter</span><span>Firebase</span></div>
+<a class="gh" href="https://github.com/mostafaemad21/StudyFlow" target="_blank" rel="noopener">View on GitHub</a></div>
+<div class="shot"><figure class="phone"><img src="assets/images/studyflow.jpg" alt="StudyFlow analytics screen with academic health score" loading="lazy"></figure></div>
+</article>
+
+<article class="card w">
+<div class="txt"><h3>Shopping App</h3>
+<p>An e-commerce app with product browsing, cart management, and checkout, backed by Firebase data.</p>
+<div class="tags"><span>Flutter</span><span>Firebase</span><span>State Management</span></div>
+<a class="gh" href="https://github.com/mostafaemad21/app_shoping" target="_blank" rel="noopener">View on GitHub</a></div>
+<div class="shot"><figure class="phone"><img src="assets/images/shopping.jpg" alt="Shopping app product grid" loading="lazy"></figure></div>
+</article>
+
+<article class="card w">
+<div class="txt"><h3>TripGlide</h3>
+<p>A travel app interface designed in Figma: destination browsing, search, filters, and bottom navigation. This one is a UI design, not a built app.</p>
+<div class="tags"><span>Figma</span><span>UI design</span></div></div>
+<div class="shot"><div class="mock"><img src="assets/images/tripglide.jpg" alt="TripGlide travel app design in a phone mockup" loading="lazy"></div></div>
+</article>
+
+<article class="card n plain">
+<div class="txt"><h3>Job Search Application</h3>
+<p>A desktop job-search application that applies A* and BFS algorithms for search and navigation functionality.</p>
+<div class="tags"><span>Python</span><span>Tkinter</span><span>A*</span><span>BFS</span></div></div>
+<svg viewBox="0 0 300 120" aria-hidden="true"><g fill="rgba(255,255,255,.18)"><circle cx="30" cy="20" r="4"/><circle cx="90" cy="20" r="4"/><circle cx="150" cy="20" r="4"/><circle cx="210" cy="20" r="4"/><circle cx="270" cy="20" r="4"/><circle cx="30" cy="60" r="4"/><circle cx="90" cy="60" r="4"/><circle cx="150" cy="60" r="4"/><circle cx="210" cy="60" r="4"/><circle cx="270" cy="60" r="4"/><circle cx="30" cy="100" r="4"/><circle cx="90" cy="100" r="4"/><circle cx="150" cy="100" r="4"/><circle cx="210" cy="100" r="4"/><circle cx="270" cy="100" r="4"/></g><path d="M30 100 L90 100 L90 60 L150 60 L150 20 L210 20 L270 20" fill="none" stroke="#ff7a59" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="30" cy="100" r="7" fill="#5eead4"/><circle cx="270" cy="20" r="7" fill="#ff7a59"/></svg>
+</article>
+
+</div>
+<p class="more">More on <a href="https://github.com/mostafaemad21" target="_blank" rel="noopener">GitHub</a>: an earthquake tracker using live public data, a C++ task manager, and a Python testing project.</p>
+</div>
+</section>
+
+<div class="light" id="experience">
+<div class="wrap">
+<h2>Experience</h2>
+<div class="two">
+<div>
+<div class="job"><h3>Flutter Mobile Developer, Freelance (Independent Clients)</h3><span class="when">2025 to present</span>
+<ul><li>Delivered 3 client projects end-to-end with a 100% completion rate and a 5.0/5.0 client satisfaction rating.</li><li>Integrated Firebase into an e-commerce application and implemented 12+ UI/UX screens from client requirements and design specifications.</li><li>Managed requirements, client communication, iterative development, and final delivery independently.</li></ul></div>
+<div class="job"><h3>Mobile App Developer Trainee, National Telecommunication Institute (NTI)</h3><span class="when">Nov 2025 to Jan 2026</span>
+<ul><li>Completed 90+ hours of intensive software and mobile development training through a competitive scholarship.</li><li>Built and deployed 4+ applications using Flutter and Dart (e-commerce, real-time monitoring, productivity, communication).</li><li>Integrated Firebase Authentication, Firestore, Cloud Storage, and 3+ REST APIs with JSON parsing and asynchronous data flows.</li><li>Developed a real-time chat application and prepared 2 applications for Google Play deployment, including app signing and release builds.</li></ul></div>
+</div>
+<div class="side">
+<div class="job"><h3>Education</h3><p><b>B.Sc. in Computer Software Engineering</b><br>Arab Academy for Science, Technology &amp; Maritime Transport (AASTMT), 2022 to 2026</p>
+<ul><li>Relevant coursework: Software Testing (Python, TDD), Data Structures (C++), Embedded Systems (ESP32, FreeRTOS).</li><li>Participated in ICPC Competitive Programming (2022).</li></ul></div>
+<div class="job"><h3>Certifications</h3><ul><li>NTI Flutter Mobile Development Scholarship, 90+ hours (2025 to 2026)</li><li>Sprints x Microsoft, Mobile Development Summer Camp, 40 hours</li></ul></div>
+<div class="job"><h3>Languages</h3><ul><li>Arabic (Native)</li><li>English (Good working proficiency)</li></ul></div>
+</div>
+</div>
+
+<div class="skills" id="skills">
+<div><h4>Mobile Development</h4><div class="chips"><span>Flutter</span><span>Dart</span><span>Android Studio</span><span>State Management</span><span>Responsive UI</span><span>Real-time Apps</span><span>Google Play Release Builds</span></div></div>
+<div><h4>Backend &amp; Cloud Services</h4><div class="chips"><span>Firebase Authentication</span><span>Firestore</span><span>Cloud Storage</span><span>REST APIs</span><span>JSON</span><span>MySQL/MariaDB</span><span>PHP</span><span>Railway</span><span>AWS (S3, EC2 fundamentals)</span></div></div>
+<div><h4>Programming Languages</h4><div class="chips"><span>Dart</span><span>Python</span><span>C++</span><span>SQL</span></div></div>
+<div><h4>Software Engineering</h4><div class="chips"><span>OOP</span><span>Data Structures</span><span>Algorithms</span><span>Microservices integration</span><span>Agile/Scrum</span></div></div>
+<div><h4>Testing</h4><div class="chips"><span>Unit Testing</span><span>TDD</span><span>Software Testing Fundamentals</span></div></div>
+<div><h4>Tools</h4><div class="chips"><span>Git</span><span>GitHub</span><span>VS Code</span><span>Figma</span><span>HTML</span><span>CSS</span></div></div>
+</div>
+</div>
+</div>
+
+<section class="contact" id="contact">
+<div class="wrap">
+<div class="head"><h2>Get in touch</h2><p>Aswan, Egypt. Open to remote and relocation.</p></div>
+<a class="mail" href="mailto:mostafaemadsaeed33@gmail.com">mostafaemadsaeed33@gmail.com</a>
+<div class="cols">
+<a href="tel:+201153168591">+20 115 316 8591</a>
+<a href="https://github.com/mostafaemad21" target="_blank" rel="noopener">github.com/mostafaemad21</a>
+<a href="https://www.linkedin.com/in/mostafa-emad-0b4947330" target="_blank" rel="noopener">LinkedIn</a>
+<a href="assets/docs/Mostafa_Emad_CV.pdf">Download CV</a>
+</div>
+<p class="foot">Mostafa Emad, Flutter Mobile Developer. 2026.</p>
+</div>
+</section>
+</body>
+</html>
